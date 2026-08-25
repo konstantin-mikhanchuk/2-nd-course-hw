@@ -6,6 +6,10 @@
   font-family: "Montserrat";
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body, a, button, input, textarea, select {
   font-family: "Montserrat";
 }
@@ -69,6 +73,32 @@ body, a, button, input, textarea, select {
   border-color: #000000;
 }
 
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  background-color: #BCEC30;
+  height: 90px;
+}
+.marquee__text {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  font-weight: 700;
+  color: #202027;
+  font-size: 30px;
+  padding-top: 27px;
+  gap: 51px;
+  animation: marquee-move 25s linear infinite;
+}
+
+@keyframes marquee-move {
+  0% {
+    transform: translateX(100vw);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
 .about {
   background-color: #202027;
   height: 1470px;
@@ -362,6 +392,23 @@ body, a, button, input, textarea, select {
     margin-left: calc(50% - 148px);
     margin-right: calc(50% - 148px);
   }
+  .marquee {
+    height: 51px;
+    display: flex;
+    align-items: center;
+  }
+  .marquee__text {
+    font-size: 16px;
+    gap: 27px;
+    animation: marquee-move 25s linear infinite;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .marquee__text svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+  }
   .about {
     background-image: none !important;
     height: 3740px;
@@ -515,5 +562,64 @@ body, a, button, input, textarea, select {
   }
   .footer__text {
     font-size: 16px;
+  }
+}
+@media (max-width: 1322px) and (min-width: 767px) {
+  .header {
+    height: 530px;
+    background-image: url("img/mobstar-big.svg"), url("img/star-left.svg"), url("img/star-mid-left.svg"), url("img/star-mid.svg"), url("img/star-right.svg");
+    background-repeat: no-repeat;
+    background-position: right 0px top 0px, left 4.3% top 13.2%, left 10.8% top 9.7%, right 18.5% bottom 19%, right 9.8% bottom 8.3%;
+  }
+  .header__title {
+    padding-top: 150px;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding-left: 50px;
+    padding-right: 0px;
+    box-sizing: border-box;
+    font-size: 50px;
+  }
+  .header__subtitle {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+  .header__button {
+    display: flex;
+    margin: 0 auto;
+  }
+  .about {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .games-desktop {
+    display: flex;
+    align-items: center;
+    padding-left: 0;
+    text-align: center;
+  }
+  .games-desktop__card {
+    width: 700px;
+  }
+  .games-desktop__comment, .games-desktop__description, .games-desktop__button {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .games-desktop__description {
+    width: 100% !important;
+    max-width: 500px;
+    padding-left: 24px;
+    padding-right: 24px;
+    box-sizing: border-box;
   }
 }/*# sourceMappingURL=style.css.map */

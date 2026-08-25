@@ -4,6 +4,9 @@
     box-sizing: border-box;
     font-family: 'Montserrat'; 
 }
+html {
+  scroll-behavior: smooth;
+}
 body, a, button, input, textarea, select {
     font-family: 'Montserrat';
 }
@@ -76,6 +79,31 @@ $color-main: #202027;
         }
     }
 }
+.marquee {
+  width: 100%;
+  overflow: hidden; 
+  background-color: #BCEC30;
+  height: 90px;
+    &__text {
+    display: inline-flex; 
+    align-items: center;
+    white-space: nowrap;
+    font-weight: 700; 
+    color: $color-main;
+    font-size: 30px;
+    padding-top: 27px;
+    gap: 51px;
+    animation: marquee-move 25s linear infinite;
+    }
+}
+@keyframes marquee-move {
+    0% {
+        transform: translateX(100vw);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+    }
 .about {
     background-color: #202027;
     height: 1470px;
@@ -330,3 +358,4 @@ $color-main: #202027;
     }
 }
 @import 'mobile';
+@import 'gtablet';
