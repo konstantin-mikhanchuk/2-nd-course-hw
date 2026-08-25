@@ -53,6 +53,23 @@
             margin-right: calc(50% - 148px);
         }
     }
+    .marquee {
+    height: 51px;
+    display: flex;
+    align-items: center;
+        &__text {
+        font-size: 16px;
+        gap: 27px;
+        animation: marquee-move 25s linear infinite;
+        padding-top: 0;
+        padding-bottom: 0; 
+            svg {
+            width: 19px;   
+            height: 19px;  
+            flex-shrink: 0; 
+            }
+        }
+    }
     .about {
         background-image: none !important;
         height: 3740px;

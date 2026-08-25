@@ -17,6 +17,34 @@
             <a href="#about" class="header__button">Поехали!</a>    
         </div>
     </header>
+    <div class="marquee">
+        <span class="marquee__text">
+        ВИКТОРИНА
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0L22.8616 13.1384L36 18L22.8616 22.8616L18 36L13.1384 22.8616L0 18L13.1384 13.1384L18 0Z" fill="#202027"/>
+        </svg>
+        УГАДАЙ ЧИСЛО
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0L22.8616 13.1384L36 18L22.8616 22.8616L18 36L13.1384 22.8616L0 18L13.1384 13.1384L18 0Z" fill="#202027"/>
+        </svg>
+        ПЕРЕВЕРНИ ТЕКСТ
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0L22.8616 13.1384L36 18L22.8616 22.8616L18 36L13.1384 22.8616L0 18L13.1384 13.1384L18 0Z" fill="#202027"/>
+        </svg>
+        ПРОСТАЯ АРИФМЕТИКА
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0L22.8616 13.1384L36 18L22.8616 22.8616L18 36L13.1384 22.8616L0 18L13.1384 13.1384L18 0Z" fill="#202027"/>
+        </svg>
+        КАМЕНЬ, НОЖНИЦЫ, БУМАГА
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0L22.8616 13.1384L36 18L22.8616 22.8616L18 36L13.1384 22.8616L0 18L13.1384 13.1384L18 0Z" fill="#202027"/>
+        </svg>
+        ГЕНЕРАТОР СЛУЧАЙНЫХ ЦВЕТОВ
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0L22.8616 13.1384L36 18L22.8616 22.8616L18 36L13.1384 22.8616L0 18L13.1384 13.1384L18 0Z" fill="#202027"/>
+        </svg>
+        </span>
+    </div>
     <section id="about" class="about">
         <div class="about__container">
             <h2 class="about__title">Об играх</h2>
@@ -73,7 +101,7 @@
                 <p class="games__description">Отвечай на вопросы викторины<br>с вариантами ответов.</p>
                 <span class="games__button">Играть!</span>
             </a>
-            <a href="#game-card-6" class="games__card games__card_size-extra-large">
+            <a href="#game-card-6" class="games__card games__card_size-extra-large" onclick="if(window.innerWidth <= 767) { mobilColorPlay(); return false; }">
                 <picture>
                     <source srcset="img/game6s.jpg" media="(max-width: 767px)">
                     <img src="img/game6.jpg" alt="Игра 6" class="games__image">
@@ -81,7 +109,7 @@
                 <h3 class="games__title">Игра №6</h3>
                 <p class="games__comment">Генератор случайных цветов</p>
                 <p class="games__description">Игра, в которой при клике<br>на кнопку фон страницы меняется на случайный.</p>
-                <span class="games__button">Играть!</span>
+                <span class="games__button games-desktop__button_mobspecial">Играть!</span>
             </a>
         </div>
     </section>
@@ -144,7 +172,7 @@
             <div class="games-desktop__content-box">
                 <h3 class="games-desktop__comment">Генератор случайных <br>цветов</h3>
                 <p class="games-desktop__description">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
-                <a href="#" class="games-desktop__button">Играть!</a>
+                <a href="#" class="games-desktop__button games-desktop__button_special" onclick="colorPlay(); return false;">Играть!</a>
             </div>
         </div>
     </section>

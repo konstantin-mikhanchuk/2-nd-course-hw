@@ -1,0 +1,71 @@
+@media (max-width: 1322px) and (min-width: 767px)  {
+    .header {
+        height: 530px;
+        background-image:
+        url('img/mobstar-big.svg'),       
+        url('img/star-left.svg'),    
+        url('img/star-mid-left.svg'),
+        url('img/star-mid.svg'),     
+        url('img/star-right.svg');   
+        background-repeat: no-repeat;
+        background-position:  
+        right 0px top 0px,            
+        left 4.3% top 13.2%,         
+        left 10.8% top 9.7%,         
+        right 18.5% bottom 19%,
+        right 9.8% bottom 8.3%;
+        &__title {
+            padding-top: 150px;
+            max-width: 100%; 
+            margin-left: auto; 
+            margin-right: auto;
+            text-align: center; 
+            padding-left: 50px;
+            padding-right: 0px;
+            box-sizing: border-box;
+            font-size: 50px;
+        } 
+        &__subtitle {
+            max-width: 100%; 
+            margin-left: auto; 
+            margin-right: auto;
+            text-align: center; 
+            padding-left: 20px;
+            padding-right: 20px;
+            box-sizing: border-box;
+        } 
+        &__button {
+            display: flex; 
+            margin: 0 auto; 
+        }
+    }
+    .about {
+        position: absolute; 
+        width: 1px;          
+        height: 1px;
+        overflow: hidden;     
+        clip: rect(0 0 0 0); 
+    }
+    .games-desktop {
+        display: flex;
+        align-items: center;
+        padding-left: 0; 
+        text-align: center; 
+        &__card { 
+        width: 700px;
+        }
+        &__comment,
+        &__description,
+        &__button {
+            margin-left: auto;
+            margin-right: auto;
+        }
+        &__description {
+        width: 100% !important; 
+        max-width: 500px; 
+        padding-left: 24px;
+        padding-right: 24px;
+        box-sizing: border-box;
+        }
+    }
+}
